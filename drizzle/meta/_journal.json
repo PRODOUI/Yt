@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796581963064,
+      "tag": "0000_original_athar",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796582187992,
+      "tag": "0001_private_upload_tickets",
+      "breakpoints": true
+    }
+  ]
+}
